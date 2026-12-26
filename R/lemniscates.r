@@ -16,6 +16,7 @@
 #' @param n Number of observations.
 #' @param sd Standard deviation of (independent multivariate) Gaussian noise.
 #' @example inst/examples/ex-lemniscates.r
+#' @family rejection samplers
 NULL
 
 #' @rdname lemniscates

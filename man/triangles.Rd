@@ -51,3 +51,10 @@ J Arvo (2001) Stratified Sampling of 2-Manifolds. \emph{SIGRAPH 2001 (State of t
 Art in Monte Carlo Ray Tracing for Realistic Image Synthesis)}, Course Notes,
 Vol. 29. \url{https://www.cs.princeton.edu/courses/archive/fall04/cos526/papers/course29sig01.pdf}
 }
+\seealso{
+Other volume-preserving samplers: 
+\code{\link{annuli}},
+\code{\link{circles}},
+\code{\link{sphere}}
+}
+\concept{volume-preserving samplers}

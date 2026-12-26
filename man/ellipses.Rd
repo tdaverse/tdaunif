@@ -52,3 +52,14 @@ pairs(x, asp = 1, pch = 19, cex = .5)
 x <- sample_cylinder_elliptical(120, ar = 3, width = 2*pi)
 pairs(x, asp = 1, pch = 19, cex = .5)
 }
+\seealso{
+Other rejection samplers: 
+\code{\link{arch-spirals}},
+\code{\link{klein-bottles}},
+\code{\link{lemniscates}},
+\code{\link{mobius-strips}},
+\code{\link{real-projective-planes}},
+\code{\link{tori}},
+\code{\link{trefoil}}
+}
+\concept{rejection samplers}

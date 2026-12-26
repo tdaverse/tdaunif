@@ -27,6 +27,7 @@
 #'   1, which generates a uniform sample.
 #' @param sd Standard deviation of (independent multivariate) Gaussian noise.
 #' @example inst/examples/ex-sphere.r
+#' @family volume-preserving samplers
 NULL
 
 #' @rdname sphere

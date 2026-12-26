@@ -19,6 +19,7 @@
 #'   ellipse).
 #' @param sd Standard deviation of (independent multivariate) Gaussian noise.
 #' @example inst/examples/ex-ellipses.r
+#' @family rejection samplers
 NULL
 
 #' @rdname ellipses

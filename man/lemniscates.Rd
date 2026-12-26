@@ -44,3 +44,14 @@ P Diaconis, S Holmes, and M Shahshahani (2013) Sampling from a Manifold.
 \emph{Advances in Modern Statistical Theory and Applications: A Festschrift in
 honor of Morris L. Eaton}, 102--125. \doi{10.1214/12-IMSCOLL1006}
 }
+\seealso{
+Other rejection samplers: 
+\code{\link{arch-spirals}},
+\code{\link{ellipses}},
+\code{\link{klein-bottles}},
+\code{\link{mobius-strips}},
+\code{\link{real-projective-planes}},
+\code{\link{tori}},
+\code{\link{trefoil}}
+}
+\concept{rejection samplers}

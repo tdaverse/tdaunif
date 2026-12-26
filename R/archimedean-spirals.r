@@ -31,6 +31,7 @@
 #'   spiral at one wrap).
 #' @param sd Standard deviation of (independent multivariate) Gaussian noise.
 #' @example inst/examples/ex-archimedean-spirals.r
+#' @family rejection samplers
 NULL
 
 #' @rdname arch-spirals

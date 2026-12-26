@@ -22,6 +22,7 @@
 #'   radii).
 #' @param sd Standard deviation of (independent multivariate) Gaussian noise.
 #' @example inst/examples/ex-mobius-strips.r
+#' @family rejection samplers
 NULL
 
 #' @rdname mobius-strips

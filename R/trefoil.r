@@ -20,6 +20,7 @@
 #' @param n Number of observations.
 #' @param sd Standard deviation of (independent multivariate) Gaussian noise.
 #' @example inst/examples/ex-trefoil.r
+#' @family rejection samplers
 
 NULL
 

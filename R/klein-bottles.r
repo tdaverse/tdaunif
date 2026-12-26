@@ -28,6 +28,7 @@
 #' @param bump Bump constant for the flat torus-based Klein bottle.
 #' @param sd Standard deviation of (independent multivariate) Gaussian noise.
 #' @example inst/examples/ex-klein-bottles.r
+#' @family rejection samplers
 NULL
 
 #' @rdname klein-bottles
