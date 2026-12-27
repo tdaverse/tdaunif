@@ -29,6 +29,7 @@
 #'   flat torus (ratio of scale factors).
 #' @param sd Standard deviation of (independent multivariate) Gaussian noise.
 #' @example inst/examples/ex-tori.r
+#' @family rejection samplers
 NULL
 
 #' @rdname tori

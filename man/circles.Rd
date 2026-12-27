@@ -46,3 +46,10 @@ plot(x, asp = 1, pch = 19, cex = .5)
 x <- sample_circles_interlocked(120, sd = .1)
 pairs(x, asp = 1, pch = 19, cex = .5)
 }
+\seealso{
+Other volume-preserving samplers: 
+\code{\link{annuli}},
+\code{\link{sphere}},
+\code{\link{triangles}}
+}
+\concept{volume-preserving samplers}
